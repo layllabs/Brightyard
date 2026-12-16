@@ -15,11 +15,166 @@
 <link rel="icon" href="favicon-32.png?v=2" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon-180.png?v=2" type="image/png" sizes="180x180">
 <link rel="apple-touch-icon" href="favicon-180.png?v=2">
-<title>Brightyard Landscaping · Year-round care and design · San Fernando Valley &amp; Ventura County</title>
-<meta name="description" content="Year-round landscape care for residential and commercial properties across the San Fernando Valley and Ventura County. Request a quote from Brightyard.">
+<title>Brightyard · Landscape Maintenance in the San Fernando Valley</title>
+<meta name="description" content="Landscape maintenance, cleanups and sprinkler repairs for homes, HOAs, apartments and businesses in the San Fernando Valley and Ventura County.">
+<link rel="canonical" href="https://brightyard.la/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brightyard">
+<meta property="og:title" content="Brightyard: landscape maintenance in the San Fernando Valley">
+<meta property="og:description" content="Landscape maintenance, cleanups and sprinkler repairs for homes, HOAs, apartments and businesses in the San Fernando Valley and Ventura County.">
+<meta property="og:url" content="https://brightyard.la/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HomeAndConstructionBusiness",
+   "@id": "https://brightyard.la/#business",
+   "name": "Brightyard",
+   "url": "https://brightyard.la/",
+   "telephone": "+1-747-239-4613",
+   "email": "joaquin@brightyard.la",
+   "description": "Year-round landscape care for residential and commercial properties in the San Fernando Valley and Ventura County.",
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Calabasas, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Hidden Hills, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Woodland Hills, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Tarzana, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Encino, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Sherman Oaks, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Studio City, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Agoura Hills, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Westlake Village, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Thousand Oaks, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Porter Ranch, CA"
+    },
+    {
+     "@type": "City",
+     "name": "Granada Hills, CA"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "San Fernando Valley"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Ventura County"
+    }
+   ],
+   "logo": "https://brightyard.la/favicon-180.png",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "07:00",
+     "closes": "18:00"
+    }
+   ],
+   "knowsLanguage": [
+    "en",
+    "es"
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Lawn and garden maintenance"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Yard cleanups and haul-away"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Hedge and shrub trimming"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Irrigation checks and small repairs"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "HOA and apartment landscape maintenance"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Commercial landscape maintenance"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://brightyard.la/#website",
+   "url": "https://brightyard.la/",
+   "name": "Brightyard",
+   "publisher": {
+    "@id": "https://brightyard.la/#business"
+   }
+  }
+ ]
+}
+</script>
 <style>
 :root{
   --green:#1E4229;
@@ -101,11 +256,24 @@ section > .wrap > p.intro{color:var(--muted);max-width:56ch;margin-bottom:34px}
 .area p{font-size:16.5px;max-width:56ch;color:var(--ink)}
 .area strong{color:var(--green-deep)}
 
+/* how it works */
+.steps{padding-left:22px;display:flex;flex-direction:column;gap:12px;max-width:60ch}
+.steps li::marker{color:var(--green);font-weight:700}
+.after{margin-top:22px;font-size:15.5px}
+
+/* guides by property type */
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:34px 44px}
+@media(max-width:640px){.guides{grid-template-columns:1fr;gap:28px}}
+.guides h3{font-size:19px;margin-bottom:9px}
+.guides ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15.5px}
+.guides a{text-underline-offset:3px;text-decoration-color:rgba(30,66,41,.35)}
+.guides a:hover{text-decoration-color:var(--green)}
+
 /* ---------- lead form ---------- */
 .lead{background:var(--green-deep);color:var(--paper);border-top:none}
 .lead .eyebrow{color:var(--gold)}
 .lead h2{color:var(--paper)}
-.lead p.intro{color:rgba(253,251,245,.75);max-width:52ch;margin-bottom:34px}
+.lead > .wrap > p.intro{color:rgba(253,251,245,.75);max-width:52ch;margin-bottom:34px}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media(max-width:640px){.form{grid-template-columns:1fr}}
 .field{display:flex;flex-direction:column;gap:7px}
@@ -169,7 +337,7 @@ footer{padding:36px 0;border-top:1px solid var(--line)}
       <h1>Landscaping that never takes a season off.</h1>
       <p>Brightyard keeps residential and commercial properties looking their best twelve months a year — dependable maintenance, thorough cleanups, and thoughtful improvements, all from one number that always answers.</p>
       <a class="btn" href="#contact">Request a call</a>
-      <p class="sub">Insured · Serving the San Fernando Valley &amp; Ventura County</p>
+      <p class="sub">Call or text <a href="tel:+17472394613">(747) 239-4613</a> · San Fernando Valley &amp; Ventura County</p>
     </div>
   </div>
 </div>
@@ -193,15 +361,29 @@ footer{padding:36px 0;border-top:1px solid var(--line)}
       </div>
       <div class="svc">
         <h3>Commercial</h3>
-        <p>Offices, retail, and managed properties — with the paperwork handled.</p>
+        <p>HOAs, apartments, offices, and retail, with a written scope for each property.</p>
         <ul>
           <li>Scheduled grounds maintenance</li>
           <li>Common-area &amp; frontage upkeep</li>
           <li>Property turnovers &amp; cleanups</li>
-          <li>COI available on request</li>
+          <li>Irrigation checks &amp; small repairs</li>
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how-it-works">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>A written scope and one flat monthly price.</h2>
+    <ol class="steps">
+      <li><strong>Reach out.</strong> Send the address or city, a few photos, and what isn't working.</li>
+      <li><strong>Joaquin looks at the property.</strong> He walks every larger property himself before pricing it.</li>
+      <li><strong>You get a written quote.</strong> It lists what's included, what isn't, and the monthly price.</li>
+      <li><strong>The work starts.</strong> You get a photo after every visit, and extra work waits for your approval.</li>
+    </ol>
   </div>
 </section>
 
@@ -210,7 +392,77 @@ footer{padding:36px 0;border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="eyebrow">Where we work</div>
     <h2>Close to home, on purpose.</h2>
-    <p><strong>San Fernando Valley and Ventura County.</strong> Local by design, so we're never far away.</p>
+    <p><strong>San Fernando Valley and Ventura County.</strong> That includes Calabasas, Hidden Hills, Woodland Hills, Tarzana, Encino, Sherman Oaks, Studio City, Agoura Hills, Westlake Village, Thousand Oaks, Porter Ranch, and Granada Hills.</p>
+    <p class="after">Monday to Saturday, 7 a.m. to 6 p.m. Se habla español.</p>
+  </div>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section id="guides">
+  <div class="wrap">
+    <div class="eyebrow">Guides</div>
+    <h2>Find your kind of property.</h2>
+    <p class="intro">Plain answers for the Valley and Ventura County, checked against official sources.</p>
+    <div class="guides">
+      <div>
+        <h3>HOAs and managed communities</h3>
+        <ul>
+          <li><a href="/hoa-landscape-maintenance/">HOA landscape maintenance</a></li>
+          <li><a href="/nonfunctional-turf-ban/">California's turf ban and its deadlines</a></li>
+          <li><a href="/hoa-tree-damage/">Who pays when an HOA tree causes damage</a></li>
+          <li><a href="/brush-clearance-inspections/">Brush clearance inspections</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Apartments and rentals</h3>
+        <ul>
+          <li><a href="/apartment-landscape-maintenance/">Apartment landscape maintenance</a></li>
+          <li><a href="/landscape-maintenance-contract/">What to put in a maintenance contract</a></li>
+          <li><a href="/rental-turnover-yard-cleanup/">Yard cleanup between tenants</a></li>
+          <li><a href="/apartment-water-bill/">Lowering the water bill</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Commercial properties</h3>
+        <ul>
+          <li><a href="/commercial-landscape-maintenance/">Storefronts, dispensaries, and offices</a></li>
+          <li><a href="/strip-center-landscaping/">Strip centers: landlord or tenant?</a></li>
+          <li><a href="/hotel-motel-landscaping/">Hotels and motels</a></li>
+          <li><a href="/senior-living-landscaping/">Senior living communities</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Selling, vacant, and short-term rentals</h3>
+        <ul>
+          <li><a href="/listing-yard-prep/">Getting a listing photo-ready</a></li>
+          <li><a href="/vacant-property-maintenance/">Vacant homes and code enforcement</a></li>
+          <li><a href="/short-term-rental-yard-turnover/">Short-term rental turnovers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Homeowners</h3>
+        <ul>
+          <li><a href="/garden-maintenance-quote/">What a maintenance quote should include</a></li>
+          <li><a href="/hiring-a-gardener/">What a good gardener should do</a></li>
+          <li><a href="/plant-care/">Everyday plant care</a></li>
+          <li><a href="/sprinkler-types/">Types of sprinkler systems</a></li>
+          <li><a href="/hibiscus-removal/">Removing an old hibiscus</a></li>
+          <li><a href="/indoor-plant-care/">Indoor plant care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Weather, storms, and cleanup</h3>
+        <ul>
+          <li><a href="/frost-protection/">Protecting plants from frost</a></li>
+          <li><a href="/heavy-rain-yard-prep/">Getting ready for heavy rain</a></li>
+          <li><a href="/weeds-after-rain/">Weeds after the first rain</a></li>
+          <li><a href="/santa-ana-winds/">Santa Ana winds</a></li>
+          <li><a href="/fallen-city-tree/">Who to call when a tree falls</a></li>
+          <li><a href="/green-bin-yard-waste/">What goes in the green bin</a></li>
+          <li><a href="/bulky-item-pickup/">Bulky item pickup</a></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -258,7 +510,7 @@ footer{padding:36px 0;border-top:1px solid var(--line)}
     </div>
 
     <div class="alt">
-      Prefer to reach out directly? Email <a href="mailto:joaquin@brightyard.la">joaquin@brightyard.la</a> and we'll set up a time to talk.
+      Prefer to reach out directly? Call or text <a href="tel:+17472394613">(747) 239-4613</a> or email <a href="mailto:joaquin@brightyard.la">joaquin@brightyard.la</a>.
     </div>
   </div>
 </section>
@@ -268,7 +520,7 @@ footer{padding:36px 0;border-top:1px solid var(--line)}
 <footer>
   <div class="wrap foot">
     <div><span class="name">Brightyard</span><span class="desc">Landscaping</span></div>
-    <div>© 2026 Brightyard · brightyard.la · Serving the San Fernando Valley &amp; Ventura County · <a href="/privacy/" style="color:inherit">Privacy</a></div>
+    <div>© 2026 Brightyard · (747) 239-4613 · Serving the San Fernando Valley &amp; Ventura County · <a href="/privacy/" style="color:inherit">Privacy</a></div>
   </div>
 </footer>
 
